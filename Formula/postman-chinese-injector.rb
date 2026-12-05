@@ -2,28 +2,28 @@
 class PostmanChineseInjector < Formula
   desc "Postman 桌面端非官方汉化工具(与 Postman, Inc. 无关)"
   homepage "https://github.com/hlmd/postman-chinese-injector"
-  version "1.11.5"
+  version "1.11.6"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/hlmd/postman-chinese-injector/releases/download/v1.11.5/postman-chinese-injector-macos-arm64.tar.xz"
-      sha256 "74e97ba8b680c1e279cad60fa05961746aedc81aa8e0efe5aadf407cee895288"
+      url "https://github.com/hlmd/postman-chinese-injector/releases/download/v1.11.6/postman-chinese-injector-macos-arm64.tar.xz"
+      sha256 "f8774352a3c010bf88c287fef755748799bec3ec756263f8eec675c61c201b11"
     end
     on_intel do
-      url "https://github.com/hlmd/postman-chinese-injector/releases/download/v1.11.5/postman-chinese-injector-macos-x64.tar.xz"
-      sha256 "ff564fda3cdbb81a8cb0f9059a3320aafeaedf83b1fd4fc86b3b9f12bc62486c"
+      url "https://github.com/hlmd/postman-chinese-injector/releases/download/v1.11.6/postman-chinese-injector-macos-x64.tar.xz"
+      sha256 "fb3d40df6c4ae2cd243c20ad374a973d40ce2f2beda6ef21569dc9e0b2a4e958"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/hlmd/postman-chinese-injector/releases/download/v1.11.5/postman-chinese-injector-linux-arm64.tar.xz"
-      sha256 "a060ca504db0f81da394ea46e460a83d0e14763339b7e45ad84930aacd88669a"
+      url "https://github.com/hlmd/postman-chinese-injector/releases/download/v1.11.6/postman-chinese-injector-linux-arm64.tar.xz"
+      sha256 "76883f37ae345da1a193433285a9e03a8dcd29853e2a444fc7f02be8f79fd521"
     end
     on_intel do
-      url "https://github.com/hlmd/postman-chinese-injector/releases/download/v1.11.5/postman-chinese-injector-linux-x64.tar.xz"
-      sha256 "37c92e015a1d3f4d0f257eac53182d5891ca04ae4036c4af3b2ff7210961f6ac"
+      url "https://github.com/hlmd/postman-chinese-injector/releases/download/v1.11.6/postman-chinese-injector-linux-x64.tar.xz"
+      sha256 "cb8cf115e217dfbb2d9d6126f3eed1b8788ccce5798b6a9b048262044fb2862d"
     end
   end
 
