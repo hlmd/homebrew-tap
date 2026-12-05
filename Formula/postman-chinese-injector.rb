@@ -2,28 +2,28 @@
 class PostmanChineseInjector < Formula
   desc "Postman 桌面端非官方汉化工具(与 Postman, Inc. 无关)"
   homepage "https://github.com/hlmd/postman-chinese-injector"
-  version "1.11.6"
+  version "1.11.7"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/hlmd/postman-chinese-injector/releases/download/v1.11.6/postman-chinese-injector-macos-arm64.tar.xz"
-      sha256 "f8774352a3c010bf88c287fef755748799bec3ec756263f8eec675c61c201b11"
+      url "https://github.com/hlmd/postman-chinese-injector/releases/download/v1.11.7/postman-chinese-injector-macos-arm64.tar.xz"
+      sha256 "5393bb33348cfb3aecea18b2af79f7fd938676a92edf9ee86f06c1834201785a"
     end
     on_intel do
-      url "https://github.com/hlmd/postman-chinese-injector/releases/download/v1.11.6/postman-chinese-injector-macos-x64.tar.xz"
-      sha256 "fb3d40df6c4ae2cd243c20ad374a973d40ce2f2beda6ef21569dc9e0b2a4e958"
+      url "https://github.com/hlmd/postman-chinese-injector/releases/download/v1.11.7/postman-chinese-injector-macos-x64.tar.xz"
+      sha256 "4002a3a2c9df2877ffb0d07fa0c2a8f5a3b17871331f3e06bdcc2d360ef043c2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/hlmd/postman-chinese-injector/releases/download/v1.11.6/postman-chinese-injector-linux-arm64.tar.xz"
-      sha256 "76883f37ae345da1a193433285a9e03a8dcd29853e2a444fc7f02be8f79fd521"
+      url "https://github.com/hlmd/postman-chinese-injector/releases/download/v1.11.7/postman-chinese-injector-linux-arm64.tar.xz"
+      sha256 "999d05fa3032b2651dbebb053a6d0acf0c415bc958a4082db92e61a8ecb6bb5b"
     end
     on_intel do
-      url "https://github.com/hlmd/postman-chinese-injector/releases/download/v1.11.6/postman-chinese-injector-linux-x64.tar.xz"
-      sha256 "cb8cf115e217dfbb2d9d6126f3eed1b8788ccce5798b6a9b048262044fb2862d"
+      url "https://github.com/hlmd/postman-chinese-injector/releases/download/v1.11.7/postman-chinese-injector-linux-x64.tar.xz"
+      sha256 "ee64305dea048d5b1057bb0f35036de13892a8691fefb1fa091f725c373a6bb1"
     end
   end
 
