@@ -2,28 +2,28 @@
 class PostmanChineseInjector < Formula
   desc "Postman 桌面端非官方汉化工具(与 Postman, Inc. 无关)"
   homepage "https://github.com/hlmd/postman-chinese-injector"
-  version "1.11.7"
+  version "1.11.8"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/hlmd/postman-chinese-injector/releases/download/v1.11.7/postman-chinese-injector-macos-arm64.tar.xz"
-      sha256 "5393bb33348cfb3aecea18b2af79f7fd938676a92edf9ee86f06c1834201785a"
+      url "https://github.com/hlmd/postman-chinese-injector/releases/download/v1.11.8/postman-chinese-injector-macos-arm64.tar.xz"
+      sha256 "d8cc5369482250fce33de93d125bf487303f3e87465e6dd009dd40549a243802"
     end
     on_intel do
-      url "https://github.com/hlmd/postman-chinese-injector/releases/download/v1.11.7/postman-chinese-injector-macos-x64.tar.xz"
-      sha256 "4002a3a2c9df2877ffb0d07fa0c2a8f5a3b17871331f3e06bdcc2d360ef043c2"
+      url "https://github.com/hlmd/postman-chinese-injector/releases/download/v1.11.8/postman-chinese-injector-macos-x64.tar.xz"
+      sha256 "7e5c62eb614852ff7dd01a6ce5bc7abd859e58944c8c045fb1b24d80ea639ac9"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/hlmd/postman-chinese-injector/releases/download/v1.11.7/postman-chinese-injector-linux-arm64.tar.xz"
-      sha256 "999d05fa3032b2651dbebb053a6d0acf0c415bc958a4082db92e61a8ecb6bb5b"
+      url "https://github.com/hlmd/postman-chinese-injector/releases/download/v1.11.8/postman-chinese-injector-linux-arm64.tar.xz"
+      sha256 "b7a325682c49d13e49eba9ad34b8ab5f00c5c79edd86fdd7da464bb76d557148"
     end
     on_intel do
-      url "https://github.com/hlmd/postman-chinese-injector/releases/download/v1.11.7/postman-chinese-injector-linux-x64.tar.xz"
-      sha256 "ee64305dea048d5b1057bb0f35036de13892a8691fefb1fa091f725c373a6bb1"
+      url "https://github.com/hlmd/postman-chinese-injector/releases/download/v1.11.8/postman-chinese-injector-linux-x64.tar.xz"
+      sha256 "967aa19df99062ed7e22870a0e89fe7a3fa53b9c5533b6bb79ad67c5d892bfc0"
     end
   end
 
